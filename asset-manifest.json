@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Card-React/static/css/main.ceb00f79.css",
+    "main.js": "/Card-React/static/js/main.1ff02ae5.js",
+    "static/media/chair.png": "/Card-React/static/media/chair.ac7197b19eb1365fb4d2.png",
+    "index.html": "/Card-React/index.html",
+    "main.ceb00f79.css.map": "/Card-React/static/css/main.ceb00f79.css.map",
+    "main.1ff02ae5.js.map": "/Card-React/static/js/main.1ff02ae5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ceb00f79.css",
+    "static/js/main.1ff02ae5.js"
+  ]
+}
